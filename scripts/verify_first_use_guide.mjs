@@ -78,6 +78,11 @@ try{
   await video.evaluate(async v=>{v.muted=true;await v.play();});
   await p.waitForFunction(()=>document.querySelector('video')?.currentTime>.12);
   assert.equal(await video.evaluate(v=>v.videoWidth===1280&&v.videoHeight===720&&v.duration>20),true);
+  await video.evaluate(v=>{v.textTracks[0].mode='hidden';});
+  await p.waitForFunction(()=>document.querySelector('video track')?.readyState===2);
+  const subtitles=await video.evaluate(v=>Array.from(v.textTracks[0].cues,cue=>cue.text).join(''));
+  assert.match(subtitles,/确认并保存待办/);
+  assert.match(subtitles,/本人办理材料/);
   await video.evaluate(v=>{v.currentTime=v.duration-1;});
   await p.waitForFunction(()=>{const v=document.querySelector('video');return v&&!v.seeking&&v.duration-v.currentTime<1.5;});
   await p.getByRole('button',{name:'返回指引'}).click();await pointed(p,receive);

@@ -2,7 +2,7 @@
   "format": 1,
   "esbuild": "0.28.2",
   "entries": {
-    "js": "/static/dist/app-CLADLITI.js",
+    "js": "/static/dist/app-KF7KE46M.js",
     "css": "/static/dist/styles-KPHPJIXH.css"
   },
   "sources": {
@@ -88,7 +88,7 @@
     "static/genui/transport.js": "ed3766f2a6b3c4314bde3bb37d81b58e74777554cafb3ea73aee7c20505430aa",
     "static/genui/typography.js": "ac79b898c4877b91c65ecbf7f265fa58b32fa76b3f7060c4c7761212fef54707",
     "static/genui/work-view.js": "068efc8edf74a157bb4bc958fcc718706d1529c30bba7ad6b6a023009ed76aae",
-    "static/getting-started.js": "6a2d82f26e3ea55a6314c4c3aa16c0104eda96e9131c6eb817254e1cb09cde03",
+    "static/getting-started.js": "3bdec6da10e290131b31162f63545c615f8c6d6e31667486d5fdacb6d4cfbb54",
     "static/guide-spotlight.js": "aef4eafe3c9b21298be0fd5fa2b34b89296336394ffa5fb063d86cd642cc2648",
     "static/guide-tour.js": "fa1e5ca98c64b59d00e9cc3cffea3f8110ff41988a37f1fd1173c7ca045261db",
     "static/handling-assistant.js": "d87c8ffc03d427289745384d17ad41c5e1edcf9e0b004ea32818771c233a9497",
@@ -217,7 +217,7 @@
     "static/dist/chunks/notice-lifecycle-HMHB7TH7.js": "85479cc211f868345efc19b32670b0594b589ce083218506cbe84c313cb60ad6",
     "static/dist/chunks/insights-NW7ZOBBX.js": "2a0cda9f63783d1477d7fe20ca4ad4323aa9ad91e390bf53ac24668d99d6707d",
     "static/dist/chunks/calendar-EBEUPB25.js": "53a92b48df50e558392800201150fcacf13cd717ff6c5e91e45fa85f98d2d7f9",
-    "static/dist/app-CLADLITI.js": "3e712db3cb7a5b8b646f85fb995b1c1f8c1bfe5c8388f0924cbabe80ef478148",
+    "static/dist/app-KF7KE46M.js": "fec2d42053b2b07577f68d3a028a691a8e331fedeae0b2b101de2b7146bae9ea",
     "static/dist/chunks/chunk-VHWCVQYR.js": "ee3f5e93dcc10ca53a258f34c016ed12fca6e8bd097c2fc5dab5a8e3f1a0fbca",
     "static/dist/chunks/memory-YH2W7ORI.js": "e358f2a9eef11eb0f6247413dcfbef93078c4d2a97ffb009ceb05e500e6d7ea6",
     "static/dist/chunks/collaboration-CMBOZBVL.js": "40b4300beb844a60737b1d3ecd5748262eedb0d7ae7f6b76c54054e78858bf6e",
@@ -236,6 +236,6 @@
     "static/dist/chunks/chunk-O5S2CXFI.js": "a258ed10d3bcf6bdd9bbb92a9a20b6fca000982fe180ada3334861954ceb4f98",
     "static/dist/chunks/chunk-HWBRJJQM.js": "b2e1afdfadc4d1982aa266fac2e75c25deb5397bcdf727881b8036311e3f764d",
     "static/dist/styles-KPHPJIXH.css": "d23a4a5b485d7d9224a432a12f999bf2e5eb945c74a58e041dcf88ad93718326",
-    "static/dist/index.html": "758c1794ed7b12a4a729b622b2a44da6bbaeec29bf778209bb58675bf9881c10"
+    "static/dist/index.html": "fb350a46690dd8e21fd6263e886c449f7a9d4953653eb9fdeaee6b8954a47276"
   }
 }
